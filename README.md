@@ -75,13 +75,13 @@ This project is open-source, developed as a work in progress.
 │
 ├── data/
 
-|   │   
+  
 |   └── products.csv
 
-|
-│
+
+
 └── src/
-    |
+    
 
     ├── model/
     |    |
@@ -94,5 +94,5 @@ This project is open-source, developed as a work in progress.
     ├── train_model_2.py
     |
     |
-    
+
     └── predict_category_label.py
