@@ -51,10 +51,15 @@ Find product category by analyzing product title
 ### Train the model 
 
 ... bash 
+
 cd src 
+
 python train_model_2.py
+
 ...
-This will create a file called 
+
+This will create a file called category_label_model.pkl.
+
 
 ### Run interface 
 use the interface scrit (model_test.py)
@@ -69,11 +74,18 @@ This project is open-source, developed as a work in progress.
 
 │
 ├── data/
+
 │   └── products.csv
+
 │
 └── src/
+
     ├── model/
+
     │   └── category_label_model.pkl
+
     |
     ├── train_model_2.py
+
     └── predict_category_label.py
+    
