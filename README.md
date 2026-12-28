@@ -72,11 +72,11 @@ This project is open-source, developed as a work in progress.
 
 ## Project Structure 
 
-│
+
 ├── data/
 
   
-|   └── products.csv
+      └── products.csv
 
 
 
