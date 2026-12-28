@@ -2,7 +2,8 @@ import joblib
 import pandas as pd
  
 # Load the saved model
-model = joblib.load("category_label_model.pkl")
+model = joblib.load("model/category_label_model.pkl")
+#model = joblib.load("category_label_model.pkl")
  
 print("Model loaded successfully!")
 print("Type 'exit' at any point to stop.\n")
