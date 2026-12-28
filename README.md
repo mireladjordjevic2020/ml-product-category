@@ -46,3 +46,34 @@ Find product category by analyzing product title
     Enabled real-time testing via console input 
 
 
+## How to use 
+
+### Train the model 
+
+... bash 
+cd src 
+python train_model_2.py
+...
+This will create a file called 
+
+### Run interface 
+use the interface scrit (model_test.py)
+
+### Author 
+This repository was developed as a practice work on ML.
+
+### Licence
+This project is open-source, developed as a work in progress.
+
+## Project Structure 
+
+│
+├── data/
+│   └── products.csv
+│
+└── src/
+    ├── model/
+    │   └── category_label_model.pkl
+    |
+    ├── train_model_2.py
+    └── predict_category_label.py
