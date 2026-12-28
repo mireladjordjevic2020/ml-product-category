@@ -74,20 +74,19 @@ This project is open-source, developed as a work in progress.
 
 │
 ├── data/
-    │   
-    └── products.csv
-
+|   │   
+|   └── products.csv
+|
 │
 └── src/
-
+    |
     ├── model/
-
-
-         │  
-         └── category_label_model.pkl
-
+    |    |
+    |    │  
+    |    └── category_label_model.pkl
+    |
     |
     ├── train_model_2.py
-
+    |
     |
     └── predict_category_label.py
